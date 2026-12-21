@@ -1,0 +1,6 @@
+train_c.csv
+test_c.csv
+ex_c.csv
+submission.csv
+*publicleaderboard*.csv
+.ipynb_checkpoints/
